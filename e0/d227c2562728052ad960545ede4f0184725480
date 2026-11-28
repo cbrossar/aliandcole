@@ -1,0 +1,21 @@
+app/explore/map.tsx
+  s_09ffbf902710ed::t_cd01dce03c07f7 231,233-239
+.claude/launch.json
+  s_09ffbf902710ed::t_2525966a285dcc 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e0d227c2562728052ad960545ede4f0184725480",
+  "prompts": {},
+  "sessions": {
+    "s_09ffbf902710ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03674707-ba94-4fe5-96fe-62b6d85ce248",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Cole Brossart <cole.brossart@scribehow.com>"
+    }
+  }
+}
